@@ -246,7 +246,9 @@ Tests use **mock data for different projects** to verify the workflow end-to-end
   source .venv/bin/activate   # Windows: .venv\Scripts\activate
   pip install -r requirements.txt -r requirements-dev.txt
   pytest tests/ -v
-  ```
+```
+
+**Gherkin (API scenarios in CI):** `cd backend && pytest -q --gherkin-terminal-reporter tests/test_gherkin_api.py`
 
 ### E2E tests (Playwright)
 
